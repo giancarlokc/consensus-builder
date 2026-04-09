@@ -1,1 +1,13 @@
-Initial commit.
+HelloWorldApp
+
+Minimal macOS SwiftUI "Hello World" app.
+
+Build and run as a macOS `.app` (default):
+
+    open HelloWorldApp.xcodeproj
+
+Then build/run the HelloWorldApp scheme in Xcode.
+
+Build and run via SwiftPM (also launches a GUI window):
+
+    swift run HelloWorldApp
