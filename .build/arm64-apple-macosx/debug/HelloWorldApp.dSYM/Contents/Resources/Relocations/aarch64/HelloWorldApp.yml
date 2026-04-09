@@ -1,0 +1,30 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp'
+relocations:
+  - { offset: 0xC730C, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAV4bodyQrvg', symObjAddr: 0x0, symBinAddr: 0x100002FA0, symSize: 0x150 }
+  - { offset: 0xC73B6, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledName, symObjAddr: 0x150, symBinAddr: 0x1000030F0, symSize: 0x68 }
+  - { offset: 0xC73CA, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI15ModifiedContentVyAA4TextVAA14_PaddingLayoutVGACyxq_GAA4ViewA2aJRzAA0H8ModifierR_rlWl', symObjAddr: 0x568, symBinAddr: 0x100003508, symSize: 0x84 }
+  - { offset: 0xC73DE, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameAbstract, symObjAddr: 0x5EC, symBinAddr: 0x10000358C, symSize: 0x70 }
+  - { offset: 0xC73F2, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI11WindowGroupVyAA15ModifiedContentVyAA4TextVAA14_PaddingLayoutVGGACyxGAA5SceneAAWl', symObjAddr: 0x6A0, symBinAddr: 0x100003640, symSize: 0x6C }
+  - { offset: 0xC7406, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAVAB7SwiftUI0C0AAWl', symObjAddr: 0x740, symBinAddr: 0x1000036E0, symSize: 0x68 }
+  - { offset: 0xC741A, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAV7SwiftUI0C0AA4BodyAcDP_AC5ScenePWT', symObjAddr: 0x7EC, symBinAddr: 0x10000378C, symSize: 0x24 }
+  - { offset: 0xC742E, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAVMa', symObjAddr: 0x810, symBinAddr: 0x1000037B0, symSize: 0x14 }
+  - { offset: 0xC7442, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI4TextVWOh', symObjAddr: 0x838, symBinAddr: 0x1000037D8, symSize: 0x44 }
+  - { offset: 0xC7456, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI4TextV7StorageOWOe', symObjAddr: 0x87C, symBinAddr: 0x10000381C, symSize: 0x40 }
+  - { offset: 0xC746A, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI15ModifiedContentVyAA4TextVAA14_PaddingLayoutVGWOh', symObjAddr: 0x8BC, symBinAddr: 0x10000385C, symSize: 0x44 }
+  - { offset: 0xC747E, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI15ModifiedContentVyAA4TextVAA14_PaddingLayoutVGWOr', symObjAddr: 0x900, symBinAddr: 0x1000038A0, symSize: 0x48 }
+  - { offset: 0xC7492, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI4TextV7StorageOWOy', symObjAddr: 0x948, symBinAddr: 0x1000038E8, symSize: 0x40 }
+  - { offset: 0xC74AE, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAV4bodyQrvg', symObjAddr: 0x0, symBinAddr: 0x100002FA0, symSize: 0x150 }
+  - { offset: 0xC74D2, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAV4bodyQrvg7SwiftUI4ViewPADE7paddingyQrAD4EdgeO3SetV_12CoreGraphics7CGFloatVSgtFQOyAD4TextV_Qo_ycfU_', symObjAddr: 0x1B8, symBinAddr: 0x100003158, symSize: 0x1D4 }
+  - { offset: 0xC74F7, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI4ViewPAAE7paddingyQrAA4EdgeO3SetV_12CoreGraphics7CGFloatVSgtFfA_', symObjAddr: 0x38C, symBinAddr: 0x10000332C, symSize: 0x20 }
+  - { offset: 0xC75D1, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI11ViewBuilderV15buildExpressionyxxAA0C0RzlFZ', symObjAddr: 0x3AC, symBinAddr: 0x10000334C, symSize: 0x44 }
+  - { offset: 0xC75F3, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI11ViewBuilderV10buildBlockyxxAA0C0RzlFZ', symObjAddr: 0x3F0, symBinAddr: 0x100003390, symSize: 0x44 }
+  - { offset: 0xC761F, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI11WindowGroupV11makeContentACyxGxyc_tcfC', symObjAddr: 0x434, symBinAddr: 0x1000033D4, symSize: 0x134 }
+  - { offset: 0xC7679, size: 0x8, addend: 0x0, symName: '_$s7SwiftUI12SceneBuilderV15buildExpressionyxxAA0C0RzlFZ', symObjAddr: 0x65C, symBinAddr: 0x1000035FC, symSize: 0x44 }
+  - { offset: 0xC76AE, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAV5$mainyyFZ', symObjAddr: 0x70C, symBinAddr: 0x1000036AC, symSize: 0x34 }
+  - { offset: 0xC76CE, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAVABycfC', symObjAddr: 0x7A8, symBinAddr: 0x100003748, symSize: 0x4 }
+  - { offset: 0xC76EF, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAV7SwiftUI0C0AacDP4body4BodyQzvgTW', symObjAddr: 0x7AC, symBinAddr: 0x10000374C, symSize: 0x14 }
+  - { offset: 0xC770A, size: 0x8, addend: 0x0, symName: '_$s13HelloWorldAppAAV7SwiftUI0C0AacDPxycfCTW', symObjAddr: 0x7C0, symBinAddr: 0x100003760, symSize: 0x14 }
+  - { offset: 0xC7737, size: 0x8, addend: 0x0, symName: _HelloWorldApp_main, symObjAddr: 0x7D4, symBinAddr: 0x100003774, symSize: 0x18 }
+...

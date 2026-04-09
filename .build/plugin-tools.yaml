@@ -1,0 +1,81 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "HelloWorldApp-arm64-apple-macosx15.0-debug.exe": ["<HelloWorldApp-arm64-apple-macosx15.0-debug.exe>"]
+  "HelloWorldApp-arm64-apple-macosx15.0-debug.module": ["<HelloWorldApp-arm64-apple-macosx15.0-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<HelloWorldApp-arm64-apple-macosx15.0-debug.exe>","<HelloWorldApp-arm64-apple-macosx15.0-debug.module>"]
+  "test": ["<HelloWorldApp-arm64-apple-macosx15.0-debug.exe>","<HelloWorldApp-arm64-apple-macosx15.0-debug.module>"]
+default: "main"
+nodes:
+  "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/Sources/HelloWorldApp/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp":
+    is-mutated: true
+commands:
+  "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp-entitlement.plist"]
+    description: "Write auxiliary file /private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp-entitlement.plist"
+
+  "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/Sources/HelloWorldApp/main.swift"]
+    outputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/sources"]
+    description: "Write auxiliary file /private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/sources"
+
+  "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/main.swift.o"]
+    outputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.product/Objects.LinkFileList"
+
+  "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<HelloWorldApp-arm64-apple-macosx15.0-debug.exe>":
+    tool: phony
+    inputs: ["<HelloWorldApp-arm64-apple-macosx15.0-debug.exe-CodeSigning>"]
+    outputs: ["<HelloWorldApp-arm64-apple-macosx15.0-debug.exe>"]
+
+  "<HelloWorldApp-arm64-apple-macosx15.0-debug.module>":
+    tool: phony
+    inputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/main.swift.o","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/Modules/HelloWorldApp.swiftmodule"]
+    outputs: ["<HelloWorldApp-arm64-apple-macosx15.0-debug.module>"]
+
+  "C.HelloWorldApp-arm64-apple-macosx15.0-debug.exe":
+    tool: shell
+    inputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/main.swift.o","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.product/Objects.LinkFileList"]
+    outputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/HelloWorldApp"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-L","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug","-o","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp","-module-name","HelloWorldApp","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_HelloWorldApp_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.product/Objects.LinkFileList","-target","arm64-apple-macosx12.0","-Xlinker","-add_ast_path","-Xlinker","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/Modules/HelloWorldApp.swiftmodule","-F","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xlinker","-rpath","-Xlinker","/Library/Developer/CommandLineTools/Library/Developer/Frameworks"]
+
+  "C.HelloWorldApp-arm64-apple-macosx15.0-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp-entitlement.plist"]
+    outputs: ["<HelloWorldApp-arm64-apple-macosx15.0-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/HelloWorldApp"
+    args: ["codesign","--force","--sign","-","--entitlements","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp-entitlement.plist","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp"]
+
+  "C.HelloWorldApp-arm64-apple-macosx15.0-debug.module":
+    tool: shell
+    inputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/Sources/HelloWorldApp/main.swift","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/sources"]
+    outputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/main.swift.o","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/Modules/HelloWorldApp.swiftmodule"]
+    description: "Compiling Swift Module 'HelloWorldApp' (1 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","HelloWorldApp","-emit-dependencies","-emit-module","-emit-module-path","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/Modules/HelloWorldApp.swiftmodule","-output-file-map","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/output-file-map.json","-incremental","-c","@/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/sources","-I","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx12.0","-enable-batch-mode","-index-store-path","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j12","-DSWIFT_PACKAGE","-DDEBUG","-module-cache-path","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","HelloWorldApp_main","-parse-as-library","-swift-version","5","-F","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g","-package-name","task_11f9f0c3_0160_49a1_a830_7664dfed229b"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/Sources/HelloWorldApp/","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/Package.swift","/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

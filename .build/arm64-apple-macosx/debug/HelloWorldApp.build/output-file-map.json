@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/master.swiftdeps"
+  },
+  "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/Sources/HelloWorldApp/main.swift": {
+    "dependencies": "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/main.d",
+    "object": "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/main.swift.o",
+    "swiftmodule": "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/main~partial.swiftmodule",
+    "swift-dependencies": "/private/var/folders/_c/6x839lv96fq25b7fp6kn2cqh0000gn/T/TASK-11f9f0c3-0160-49a1-a830-7664dfed229b/.build/arm64-apple-macosx/debug/HelloWorldApp.build/main.swiftdeps"
+  }
+}
